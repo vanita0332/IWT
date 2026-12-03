@@ -1,0 +1,39 @@
+<!-- Design a single-page admission form with three clearly grouped sections: personal details, academic details, 
+ and course preferences. Collect the student’s name, date of birth, email, phone number, Class 12 percentage 
+ (0–100), preferred course, and up to three extracurricular interests. Include a document upload that accepts PDF 
+ files only. Use <fieldset> and <legend>, appropriate input types, labels, and validation attributes. Submit to
+     admission.php using POST. -->
+
+<html>
+    <head>
+        <title>
+        a11
+        </title>
+    </head>
+    <body>
+    <form action="admission.php" method="post">
+        <h2>personal details</h2>
+    <p style="font-size:20px"> name: &nbsp;
+                <input type="text" required>
+            </p>
+
+            <p style="font-size:20px">  enter ur email: &nbsp;
+                <input type="email" required>
+            </p>
+
+            <p style="font-size:20px"> dob: &nbsp;
+                <input type="date" required>
+            </p>
+
+            <p style="font-size:20px">  phone number: &nbsp;
+                <input type="tel" required>
+            </p>
+             <h2>academic details</h2>
+             <p style="font-size:20px">  class 12 percentage: &nbsp;
+                <input type="number" min="0" max="100" required>
+            </p>
+
+<p style="font-size:20px">  submit your report card: &nbsp;
+    <input type="file" accept=".pdf,application/pdf" required>
+    </p>
+    <p style="font-size:20px">  preferred courses: &nbsp;

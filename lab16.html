@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Dashboard</title>
+<style>
+*{box-sizing:border-box;}
+body{font-family:Arial;background:#f0f4ff;margin:0;padding:30px;}
+h1{text-align:center;color:navy;}
+.container{width:80%;margin:auto;}
+.card{background:white;padding:20px;margin:15px;border-radius:10px;border:1px solid #ccc;}
+.card h2{color:navy;}
+.card::before{content:"NEW";background:orange;color:white;padding:5px 10px;border-radius:5px;font-size:12px;}
+.card::after{content:" →";color:blue;font-weight:bold;}
+.card:hover{background:#dce6ff;transform:scale(1.02);}
+.card:first-child{border:2px solid blue;}
+.card:nth-child(2){background:#e8f5e9;}
+button{background:navy;color:white;padding:10px 20px;border:none;border-radius:5px;cursor:pointer;}
+button:hover{background:royalblue;}
+input{padding:10px;border:1px solid gray;border-radius:5px;}
+input:focus{outline:2px solid blue;background:#eef3ff;}
+</style>
+</head>
+<body>
+<h1>Student Dashboard</h1>
+<div class="container">
+<div class="card">
+<h2>HTML</h2>
+<p>Learn the basics of web development.</p>
+</div>
+<div class="card">
+<h2>CSS</h2>
+<p>Learn styling and responsive design.</p>
+</div>
+<div class="card">
+<h2>JavaScript</h2>
+<p>Learn interactive web development.</p>
+</div>
+<input type="text" placeholder="Enter your name">
+<br><br>
+<button>Submit</button>
+</div>
+</body>
+</html>

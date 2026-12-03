@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>lab7</title>
+</head>
+<body>
+<h1>Student Registration Form</h1>
+<form>
+Name:
+<input type="text" name="name" required minlength="3" maxlength="30" pattern="[A-Z a-z]">
+<br><br>
+Email:
+<input type="email" name="email" required>
+<br><br>
+Age:
+<input type="number" name="age" min="16" max="30" required>
+<br><br>
+Password:
+<input type="password" name="password" required minlength="8" maxlength="20">
+<br><br>
+Gender:
+<input type="radio" name="gender" value="male" required> Male<br>
+<input type="radio" name="gender" value="female"> Female
+<br><br>
+Hobbies:
+<input type="checkbox" name="hobby" value="sports"> Sports
+<input type="checkbox" name="hobby" value="music"> Music
+<input type="checkbox" name="hobby" value="coding"> Coding
+<br><br>
+Course:
+<select name="course" required>
+<option value="">Select Course</option>
+<option value="cse">B.Tech CSE</option>
+<option value="bca">BCA</option>
+<option value="mca">MCA</option>
+</select>
+<br><br>
+Address:
+<textarea name="address" rows="4" cols="30" required minlength="10" maxlength="200"></textarea>
+<br><br>
+Phone:
+<input type="tel" name="phone" pattern="[0-9]{10}" required>
+<br><br>
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+</form>
+</body>
+</html>

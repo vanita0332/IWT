@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #a33b20;
+            margin-bottom: 30px;
+        }
+
+        /* Flexbox container */
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 25px;
+        }
+
+        /* Individual food cards */
+        .food-card {
+            width: 250px;
+            min-height: 330px;
+            flex: 1 1 220px;
+            max-width: 280px;
+
+            background-color: white;
+            border: 2px solid #ead5c4;
+            border-radius: 12px;
+
+            padding: 20px;
+            text-align: center;
+        }
+
+        .food-image {
+            background-color: #ffe5cc;
+            height: 120px;
+            padding: 30px;
+            font-size: 45px;
+            border-radius: 8px;
+        }
+
+        .food-card h2 {
+            color: #8b321c;
+        }
+
+        .food-card p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: #268044;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        button {
+            background-color: #a33b20;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Tablet and mobile screens */
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            .menu-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .food-card {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Food Menu</h1>
+
+    <div class="menu-container">
+
+        <div class="food-card">
+            <div class="food-image">🍔</div>
+            <h2>Burger</h2>
+            <p>Delicious cheese burger with fresh vegetables.</p>
+            <div class="price">₹149</div>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-image">🍕</div>
+            <h2>Pizza</h2>
+            <p>Freshly baked pizza with cheese and toppings.</p>
+            <div class="price">₹249</div>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-image">🍝</div>
+            <h2>Pasta</h2>
+            <p>Creamy pasta prepared with delicious sauce.</p>
+            <div class="price">₹199</div>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-image">🥪</div>
+            <h2>Sandwich</h2>
+            <p>Grilled sandwich with fresh vegetables.</p>
+            <div class="price">₹99</div>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

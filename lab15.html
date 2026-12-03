@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>News Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{box-sizing:border-box;}
+body{margin:0;font-family:Arial;background:#eee;}
+header{background:navy;color:white;text-align:center;padding:2vh;}
+nav{background:royalblue;padding:1rem;text-align:center;}
+nav a{color:white;margin:1rem;text-decoration:none;}
+.container{width:90%;margin:2rem auto;display:flex;gap:1rem;}
+.news{flex:3;}
+.sidebar{flex:1;background:white;padding:1rem;}
+article{background:white;padding:1rem;margin-bottom:1rem;border-radius:8px;}
+footer{background:navy;color:white;text-align:center;padding:2vh;}
+@media(max-width:900px){
+header h1{font-size:2rem;}
+}
+@media(max-width:600px){
+.container{flex-direction:column;}
+nav{display:flex;flex-direction:column;gap:10px;}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>DAILY NEWS</h1>
+<p>Latest News and Updates</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">Sports</a>
+<a href="#">Politics</a>
+<a href="#">Technology</a>
+</nav>
+<div class="container">
+<div class="news">
+<article>
+<h2>Technology Updates</h2>
+<p>Technology is changing our world.</p>
+</article>
+<article>
+<h2>Sports News</h2>
+<p>Latest updates from the sports world.</p>
+</article>
+</div>
+<div class="sidebar">
+<h3>Trending News</h3>
+<p>Business Updates</p>
+<p>World News</p>
+<p>Entertainment</p>
+</div>
+</div>
+<footer>© 2026 Daily News</footer>
+</body>
+</html>
